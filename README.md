@@ -25,7 +25,7 @@ The AI never invents HTML, components, or keys: it plans against a server-built 
 dotnet add package uTPro.Feature.AIPageBuilder
 ```
 
-The package self-wires: a composer registers the services, Management API and backoffice UI — no `Program.cs` changes. Supports **Umbraco 16, 17 and 18** (multi-targets `net9.0` for Umbraco 16 and `net10.0` for Umbraco 17 & 18).
+The package self-wires: a composer registers the services, Management API and backoffice UI - no `Program.cs` changes. Supports **Umbraco 17 and 18** (`net10.0`), shipped as two version lines (`17.*` for Umbraco 17 and `18.*` for Umbraco 18).
 
 > Works on any content model. Media and Dictionary translation run on **any** content type; **Build** needs a doc type with a Block Grid / Block List property. On a type without one, the AI Builder opens with the Build tab disabled (a friendly note) while Media/Dictionary translation keep working.
 

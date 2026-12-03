@@ -8,7 +8,7 @@ Install → configure an LLM endpoint → build a page from a prompt → fill la
 dotnet add package uTPro.Feature.AIPageBuilder
 ```
 
-Supports Umbraco 16, 17 and 18 (multi-targets `net9.0` for Umbraco 16 and `net10.0` for Umbraco 17 & 18). The package self-wires: composer, Management API and backoffice UI — no `Program.cs` changes.
+Supports **Umbraco 17 and 18** (`net10.0`), shipped as two version lines (`17.*` for Umbraco 17 and `18.*` for Umbraco 18). The package self-wires: composer, Management API and backoffice UI - no `Program.cs` changes.
 
 ## 2. Configure the LLM endpoint
 
